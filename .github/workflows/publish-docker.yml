@@ -23,4 +23,4 @@ jobs:
         with:
           context: .
           push: true
-          tags: sm3777/qr-code-generator-app:latest
+          tags: ${{ secrets.DOCKERHUB_USERNAME }}/qr-code-generator-app:latest
